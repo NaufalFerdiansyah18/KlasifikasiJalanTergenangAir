@@ -402,7 +402,7 @@
     /* Parameter Section */
     .parameters-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(3, 1fr);
       gap: 24px;
     }
 
@@ -877,7 +877,7 @@
         grid-template-columns: 1fr;
       }
       .summary-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(3, 1fr);
         gap: 12px;
       }
     }
@@ -912,16 +912,13 @@
       .hero h1 {
         font-size: 2.2rem;
       }
-      .parameters-grid, .flow-container {
+      .parameters-grid, .flow-container, .summary-grid {
         grid-template-columns: 1fr;
       }
       .about-cards {
         grid-template-columns: 1fr;
       }
       .dashboard-stats {
-        grid-template-columns: 1fr;
-      }
-      .summary-grid {
         grid-template-columns: 1fr;
       }
     }
@@ -1243,7 +1240,7 @@
         <!-- Normal -->
         <div class="param-card normal">
           <div class="param-img-container">
-            <img src="https://images.unsplash.com/photo-1515162305285-0293e4767cc2?auto=format&fit=crop&w=400&q=80" alt="Normal Road">
+            <img src="https://dsoodysseusstprod.blob.core.windows.net/strapi-media/assets/sys_master_media_h3b_hf7_8814898610206_Klasifikasi_20_Jalan_20_Raya_e51941645b.jpg" alt="Normal Road">
             <span class="param-badge">Normal</span>
           </div>
           <div class="param-info">
@@ -1265,7 +1262,7 @@
         <!-- Low Inundation -->
         <div class="param-card rendah">
           <div class="param-img-container">
-            <img src="https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?auto=format&fit=crop&w=400&q=80" alt="Low Inundation">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo1mImOZnrGBIGs6SagF54T-SgbbyBiYDjCGku49y53BO3vqa3ZHFgx2gX&s=10" alt="Low Inundation">
             <span class="param-badge">Low Inundation</span>
           </div>
           <div class="param-info">
@@ -1287,7 +1284,7 @@
         <!-- High Inundation -->
         <div class="param-card tinggi">
           <div class="param-img-container">
-            <img src="https://images.unsplash.com/photo-1485249245068-d8dc50b772e7?auto=format&fit=crop&w=400&q=80" alt="High Inundation">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7V-ObTIyuFPDoA0P9gXuClPT7SyqNHmTN5Tc5FUjAUV7F8KLas9MmQkS0&s=10" alt="High Inundation">
             <span class="param-badge">High Inundation</span>
           </div>
           <div class="param-info">
@@ -1829,7 +1826,7 @@
         var reader = new FileReader();
         
         reader.onload = function (e) {
-          $('#imagePreview').attr('src', e.target.result);
+          $('#imagePreview').attr('src', e.target.result).show();
           $('#previewContainer').fadeIn();
           $('#uploadButton').fadeIn();
           
